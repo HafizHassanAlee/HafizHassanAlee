@@ -102,15 +102,27 @@
 
 ---
 
-## 📫 Let's Connect
+## 🤝 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassan-alee)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+### Have an idea or a project in mind?
+
+I'm always happy to connect with developers, learn from others, and collaborate on interesting projects involving **Python, backend development, and AI**.
 
 <br/>
 
-⭐ *If you like my projects, feel free to star them!* ⭐
+<a href="https://linkedin.com/in/hassan-alee">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+</a>
+<a href="https://github.com/HafizHassanAlee">
+  <img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub" />
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+⭐ If you find my work useful, consider giving a repository a star.
 
 </div>

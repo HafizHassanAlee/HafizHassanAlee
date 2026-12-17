@@ -197,7 +197,7 @@ A frontend project presenting a software and AI-focused business.
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=HafizHassanAlee&bg_color=0D1712&color=E5F3EB&line=34D399&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+<img width="95%" src="./profile/activity.svg" alt="Contribution activity graph"/>
 
 </div>
 

@@ -193,7 +193,7 @@ A frontend project presenting a software and AI-focused business.
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=HafizHassanAlee&hide_border=true&background=0D1712&ring=34D399&fire=34D399&currStreakLabel=34D399&sideLabels=E5F3EB&dates=9AAFA2" alt="GitHub contribution streak"/>
+<img width="75%" src="./profile/streak.svg" alt="GitHub contribution streak"/>
 
 <br/><br/>
 

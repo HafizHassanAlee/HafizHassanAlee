@@ -1,33 +1,41 @@
-name: Update GitHub streak card
+name: Refresh GitHub profile charts
 
 on:
-  schedule:
-    - cron: "17 3 * * *"
   workflow_dispatch:
-  push:
-    paths:
-      - ".github/workflows/streak-stats.yml"
+  schedule:
+    - cron: "23 4 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  generate:
+  refresh:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Generate streak stats
-        uses: DenverCoder1/github-readme-streak-stats@v1
-        with:
-          options: user=${{ github.repository_owner }}&hide_border=true&background=0D1712&ring=34D399&fire=34D399&currStreakLabel=34D399&sideLabels=E5F3EB&dates=9AAFA2
-          path: profile/streak.svg
+      - name: Download streak card
+        run: |
+          mkdir -p profile
+          curl --fail --location --retry 3 --retry-delay 5 \
+            "https://streak-stats.demolab.com?user=HafizHassanAlee&hide_border=true&background=0D1712&ring=34D399&fire=34D399&currStreakLabel=34D399&sideLabels=E5F3EB&dates=9AAFA2" \
+            --output profile/streak.svg
+          test -s profile/streak.svg
+          grep -q "<svg" profile/streak.svg
 
-      - name: Commit updated streak card
+      - name: Download contribution activity graph
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 \
+            "https://github-readme-activity-graph.vercel.app/graph?username=HafizHassanAlee&bg_color=0D1712&color=E5F3EB&line=34D399&point=FFFFFF&area=true&hide_border=true" \
+            --output profile/activity.svg
+          test -s profile/activity.svg
+          grep -q "<svg" profile/activity.svg
+
+      - name: Commit refreshed charts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/streak.svg
-          git commit -m "Update GitHub streak card" || exit 0
+          git add profile/streak.svg profile/activity.svg
+          git commit -m "Refresh GitHub profile activity charts" || exit 0
           git push

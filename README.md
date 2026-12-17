@@ -50,6 +50,20 @@
 
 ---
 
+## 🌐 Personal Portfolio
+
+Explore my portfolio to see my projects, skills, and development journey:
+
+<div align="center">
+
+<a href="https://hafizhassanalee.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/Visit_My_Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" />
+</a>
+
+</div>
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages**

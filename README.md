@@ -1,142 +1,222 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/HafizHassanAlee/HafizHassanAlee/main/header-v2.svg" alt="Muhammad Hassan Ali — Software Developer banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=34D399&center=true&vertical=true&width=500&height=90&lines=Building+with+Python+%26+FastAPI;Learning+SQL+%26+PostgreSQL;Turning+ideas+into+working+projects" alt="Typing SVG" />
+<img width="100%" src="https://raw.githubusercontent.com/HafizHassanAlee/HafizHassanAlee/main/header-v2.svg" alt="Muhammad Hassan Ali — Developer profile banner" />
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=HafizHassanAlee&color=10b981&style=flat-square)
-![Followers](https://img.shields.io/github/followers/HafizHassanAlee?style=flat-square&color=2f81f7)
+<a href="https://hafizhassanalee.github.io/Portfolio/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0B8F69?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore portfolio"/></a>
+<a href="https://www.linkedin.com/in/hassan-alee"><img src="https://img.shields.io/badge/LET'S_CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:hafizhassanali228@gmail.com"><img src="https://img.shields.io/badge/CONTACT_ME-34443D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=34D399&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+Undergraduate;Python+%7C+FastAPI+%7C+PostgreSQL;Building+useful+things%2C+one+commit+at+a+time" alt="Developer focus" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=HafizHassanAlee&label=PROFILE+VIEWS&color=0B8F69&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/HafizHassanAlee?label=FOLLOWERS&style=flat-square&color=263B32" alt="GitHub followers"/>
 
 </div>
 
 ---
-
-## 🧑‍💻 About Me
-
-- 🎓 BS Computer Science student
-- 🔭 Currently building backend projects with **Python** and **FastAPI**
-- 🌱 Currently learning: **Docker, REST API design, React**
-- 🤝 Open to collaborating on Python, web and database projects
-- 📍 Based in Pakistan 🇵🇰
-- 💬 Ask me about: Python, FastAPI, SQL, PostgreSQL
-
----
-
-## 🏢 Rumiware
 
 <table>
-  <tr>
-    <td width="180" align="center" valign="middle">
-      <a href="https://rumiware.com/">
-        <img src="./rumiware-logo.jpeg" alt="Rumiware logo" width="150" />
-      </a>
-    </td>
-    <td valign="middle">
-      <h3><a href="https://rumiware.com/">Rumiware</a> — Software House in Lahore, Pakistan</h3>
-      <p>I'm part of <b>Rumiware</b>, a small, dedicated team building websites, mobile apps, full-stack products and AI automation for growing businesses.</p>
-      <p>
-        🌐 Web Development &nbsp;•&nbsp; 📱 Mobile Apps &nbsp;•&nbsp; ✨ AI Solutions &nbsp;•&nbsp; ⚙️ Full-Stack Products
-      </p>
-      <p>
-        🔗 <a href="https://rumiware.com/">rumiware.com</a> &nbsp;|&nbsp;
-        💻 <a href="https://github.com/rumi-ware">GitHub</a> &nbsp;|&nbsp;
-        📩 <a href="https://rumiware.com/get-quote.html">Free Consultation</a>
-      </p>
-    </td>
-  </tr>
-</table>
+<tr>
+<td width="58%" valign="top">
 
----
+## 👋 A little about me
 
-## 🌐 Personal Portfolio
+I'm **Muhammad Hassan Ali**, a Computer Science undergraduate from Pakistan, interested in building reliable software and understanding how things work behind the scenes.
 
-Explore my portfolio to see my projects, skills, and development journey:
+- 🧩 Focused on **Python, backend development & databases**
+- ⚡ Building APIs and practical applications with **FastAPI**
+- 🗃️ Working with **PostgreSQL** and data-focused tools
+- 🌱 Exploring **AI, automation and modern web technologies**
+- 🤝 Team member at **RumiWare**
+- 🎯 Learning by building, debugging and shipping projects
 
-<div align="center">
+</td>
+<td width="42%" valign="middle" align="center">
 
 <a href="https://hafizhassanalee.github.io/Portfolio/">
-  <img src="https://img.shields.io/badge/Visit_My_Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" />
-</a>
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Data & Scientific Computing**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Backend & Databases**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-
-**Tools**
-
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HafizHassanAlee) [![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/) [![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)](https://neon.tech/) [![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)](https://www.hostinger.com/) [![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)](https://analytics.google.com/)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [📝 Blogging Website using FastAPI](https://github.com/HafizHassanAlee/Blogging-Website-using-fastAPI) | A blogging web application powered by a FastAPI backend. | `Python` `FastAPI` |
-| [🗄️ Student Management System (SQL)](https://github.com/HafizHassanAlee/Student-Management-System-using-SQL) | Student management system backed by a PostgreSQL database. | `Python` `SQL` `PostgreSQL` |
-| [🎓 Student Management System](https://github.com/HafizHassanAlee/STUDENT-MANAGEMENT-SYSTEM) | Python-based student record manager with JSON file storage. | `Python` `JSON` |
-| [🤖 AI Software House Website](https://github.com/HafizHassanAlee/AI-Software-House-Website) | My first frontend project: a website for an AI and software house. | `HTML` `CSS` |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HafizHassanAlee&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HafizHassanAlee&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com/?user=HafizHassanAlee&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-### Have an idea or a project in mind?
-
-I'm always happy to connect with developers, learn from others, and collaborate on interesting projects involving **Python, backend development, and AI**.
-
-<br/>
-
-<a href="https://linkedin.com/in/hassan-alee">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-</a>
-<a href="https://github.com/HafizHassanAlee">
-  <img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub" />
+<img src="https://img.shields.io/badge/MY_PORTFOLIO-OPEN_LIVE-0B8F69?style=for-the-badge&logo=vercel&logoColor=white" alt="Open portfolio"/>
 </a>
 
 <br/><br/>
 
-**Thanks for visiting my profile!**
+**FROM IDEAS TO IMPLEMENTATION**
 
-⭐ If you find my work useful, consider giving a repository a star.
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,js,html,css,git,github,vscode&perline=3" alt="Core technologies"/>
+
+<br/>
+
+<sub>Curiosity · Consistency · Craft</sub>
+
+</td>
+</tr>
+</table>
+
+## 🧭 What I'm working towards
+
+<div align="center">
+
+| **01 · BUILD** | **02 · UNDERSTAND** | **03 · CONTRIBUTE** |
+|:---:|:---:|:---:|
+| Practical backend applications | APIs, databases & system design | Collaborate and share useful work |
+| <sub>Python · FastAPI</sub> | <sub>PostgreSQL · REST</sub> | <sub>Open source · Teamwork</sub> |
+
+</div>
+
+---
+
+## 🏢 RumiWare
+
+<table>
+<tr>
+<td width="160" align="center" valign="middle">
+<a href="https://rumiware.com/"><img src="./rumiware-logo.jpeg" width="135" alt="RumiWare logo"/></a>
+</td>
+<td valign="middle">
+
+### <a href="https://rumiware.com/">RumiWare</a> · Software & technology
+
+I'm part of a small team working on digital products and solutions for businesses.
+
+**Web development** · **Mobile apps** · **AI solutions** · **Full-stack products**
+
+<a href="https://rumiware.com/">Website</a>　·　<a href="https://github.com/rumi-ware">GitHub organization</a>
+
+</td>
+</tr>
+</table>
+
+## ⚙️ Technology toolkit
+
+<div align="center">
+
+**LANGUAGES & WEB**
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML and CSS"/>
+
+**BACKEND & DATA**
+
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,numpy" alt="FastAPI, PostgreSQL and NumPy"/>
+
+**TOOLS & WORKFLOW**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, VS Code and Vercel"/>
+
+</div>
+
+<details>
+<summary><b>More about my current toolkit</b></summary>
+<br/>
+
+- **Backend:** FastAPI, Pydantic, JWT
+- **Databases:** PostgreSQL, SQL
+- **Data:** NumPy, Pandas
+- **Frontend foundations:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code, Vercel
+
+</details>
+
+---
+
+## 🚀 Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🗂️ Student Management · SQL
+
+A student management project focused on relational data and database operations.
+
+<a href="https://github.com/HafizHassanAlee/Student-Management-System-using-SQL"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0B8F69?style=for-the-badge&logo=github&logoColor=white" alt="View SQL student management project"/></a>
+
+<sub>Python · SQL · PostgreSQL</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ✍️ Blogging Website · FastAPI
+
+A web application built around a Python backend and API-driven functionality.
+
+<a href="https://github.com/HafizHassanAlee/Blogging-Website-using-fastAPI"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0B8F69?style=for-the-badge&logo=github&logoColor=white" alt="View FastAPI blogging project"/></a>
+
+<sub>Python · FastAPI</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Student Management System
+
+A Python-based student record manager using JSON for data storage.
+
+<a href="https://github.com/HafizHassanAlee/STUDENT-MANAGEMENT-SYSTEM"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0B8F69?style=for-the-badge&logo=github&logoColor=white" alt="View student management project"/></a>
+
+<sub>Python · JSON</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI Software House Website
+
+A frontend project presenting a software and AI-focused business.
+
+<a href="https://github.com/HafizHassanAlee/AI-Software-House-Website"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0B8F69?style=for-the-badge&logo=github&logoColor=white" alt="View AI software house website"/></a>
+
+<sub>HTML · CSS</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/HafizHassanAlee?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_PROJECTS-17251F?style=for-the-badge&logo=github&logoColor=white" alt="Browse all projects"/></a>
+
+</div>
+
+---
+
+## 📈 GitHub activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HafizHassanAlee&show_icons=true&hide_border=true&bg_color=0D1712&title_color=34D399&icon_color=34D399&text_color=E5F3EB" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HafizHassanAlee&layout=compact&hide_border=true&bg_color=0D1712&title_color=34D399&text_color=E5F3EB" alt="Most used languages"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=HafizHassanAlee&hide_border=true&background=0D1712&ring=34D399&fire=34D399&currStreakLabel=34D399&sideLabels=E5F3EB&dates=9AAFA2" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=HafizHassanAlee&bg_color=0D1712&color=E5F3EB&line=34D399&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
+
+---
+
+## 🤝 Let's build something meaningful
+
+<div align="center">
+
+**Always open to learning from people, exchanging ideas and collaborating on practical projects.**
+
+<br/>
+
+<a href="https://hafizhassanalee.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0B8F69?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/hassan-alee"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:hafizhassanali228@gmail.com"><img src="https://img.shields.io/badge/EMAIL-34443D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<sub>Made with curiosity and a lot of commits. · © Muhammad Hassan Ali</sub>
 
 </div>

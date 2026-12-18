@@ -193,11 +193,11 @@ A frontend project presenting a software and AI-focused business.
 
 <br/><br/>
 
-<img width="75%" src="./profile/streak.svg" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=HafizHassanAlee&theme=dark&hide_border=true&background=0D1712&ring=34D399&fire=34D399&currStreakLabel=34D399&sideLabels=E5F3EB&dates=9CA3AF" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-<img width="95%" src="./profile/activity.svg" alt="Contribution activity graph"/>
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=HafizHassanAlee&bg_color=0D1712&color=E5F3EB&line=34D399&point=34D399&area=true&hide_border=true" alt="Contribution activity graph"/>
 
 </div>
 
